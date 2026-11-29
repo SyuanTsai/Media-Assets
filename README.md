@@ -51,6 +51,7 @@ CLI 上傳需要已授權且具有 Repository 寫入權限的帳號。這項權�
 - [Issue #4：溢洪道公告](https://github.com/SyuanTsai/Media-Assets/issues/4)
 - [Issue #5：1.13.0 更新公告](https://github.com/SyuanTsai/Media-Assets/issues/5)
 - [Issue #6：老兵五個天賦圖示](https://github.com/SyuanTsai/Media-Assets/issues/6)
+- [Issue #17：武器族圖示](https://github.com/SyuanTsai/Media-Assets/issues/17)
 
 [附件 metadata 對照](records/attachments.json)只保存文字紀錄。2026-10-01 已將主分支的 26 張圖檔移除，公告圖片及技能圖示改用附件；本次清理保留原有 Git 歷史。
 
